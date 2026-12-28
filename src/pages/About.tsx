@@ -52,7 +52,7 @@ const ROLES = [
   { title: 'QA Lead',             company: 'CitNOW Group',      period: '2026', current: true },
   { title: 'Head of QA',         company: 'Cloudbooking',      period: '2025' },
   { title: 'Test Manager',       company: 'ITS Computing Ltd', period: '2021 – 2024' },
-  { title: 'Senior QA Engineer', company: 'HHA Exchange',      period: '2019 – 2021' },
+  { title: 'Senior QA Engineer', company: 'HHAeXchange',       period: '2019 – 2021' },
   { title: 'QA Engineer',        company: 'Flowlens',          period: '2017 – 2019' },
   { title: 'UK QA Lead',         company: 'Concentrix',        period: '2013 – 2016' },
 ] as const

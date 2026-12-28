@@ -353,7 +353,7 @@ export default function Home() {
               { period: '2026',        role: 'QA Lead',             company: 'CitNOW Group', current: true },
               { period: '2025',        role: 'Head of QA',          company: 'Cloudbooking' },
               { period: '2021 – 2024', role: 'Test Manager',         company: 'ITS Computing Ltd' },
-              { period: '2019 – 2021', role: 'Senior QA Engineer',   company: 'HHA Exchange' },
+              { period: '2019 – 2021', role: 'Senior QA Engineer',   company: 'HHAeXchange' },
               { period: '2017 – 2019', role: 'QA Engineer',          company: 'Flowlens' },
               { period: '2013 – 2016', role: 'UK QA Lead',           company: 'Concentrix' },
             ].map(({ period, role, company, ...rest }, i) => (

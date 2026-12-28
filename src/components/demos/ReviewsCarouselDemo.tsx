@@ -10,7 +10,7 @@ const REVIEWS = [
   {
     name: 'Caroline Colgan',
     role: 'QA Colleague',
-    text: 'Working with Nick at HHA Exchange was an absolute pleasure! He was such a diligent and professional member of the QA team. I really appreciated his commitment to detail and his always positive attitude. I\'m so grateful for the time we got to collaborate and learn from each other.',
+    text: 'Working with Nick at HHAeXchange was an absolute pleasure! He was such a diligent and professional member of the QA team. I really appreciated his commitment to detail and his always positive attitude. I\'m so grateful for the time we got to collaborate and learn from each other.',
   },
   {
     name: 'Devin Maulayah',
