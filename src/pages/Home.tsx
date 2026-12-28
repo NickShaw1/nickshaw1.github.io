@@ -350,13 +350,13 @@ export default function Home() {
 
           <div className="flex flex-col gap-0">
             {[
-              { period: '2026',        role: 'QA Lead',             company: 'CitNOW Group' },
+              { period: '2026',        role: 'QA Lead',             company: 'CitNOW Group', current: true },
               { period: '2025',        role: 'Head of QA',          company: 'Cloudbooking' },
               { period: '2021 – 2024', role: 'Test Manager',         company: 'ITS Computing Ltd' },
               { period: '2019 – 2021', role: 'Senior QA Engineer',   company: 'HHA Exchange' },
               { period: '2017 – 2019', role: 'QA Engineer',          company: 'Flowlens' },
               { period: '2013 – 2016', role: 'UK QA Lead',           company: 'Concentrix' },
-            ].map(({ period, role, company }, i) => (
+            ].map(({ period, role, company, ...rest }, i) => (
               <m.div
                 key={company}
                 initial={reduced ? undefined : { opacity: 0, x: -12 }}
@@ -373,6 +373,9 @@ export default function Home() {
 
                 <span className="font-mono text-[11px] tracking-wider text-text-muted uppercase sm:w-24 flex-shrink-0">
                   {period}
+                  {'current' in rest && rest.current && (
+                    <> – <em className="normal-case text-accent">Present</em></>
+                  )}
                 </span>
 
                 <span className="font-display font-semibold text-[15px] text-text-primary flex-1">

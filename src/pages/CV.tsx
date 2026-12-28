@@ -1,7 +1,7 @@
 import { m } from 'framer-motion'
 import {
   Download, MapPin, ArrowLeft,
-  User, Zap, Briefcase, Clock, Code2, Award, BookOpen, GraduationCap,
+  User, Zap, Briefcase, Clock, Code2, Award, GraduationCap,
 } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import SEOHead from '../components/SEOHead'
@@ -15,138 +15,152 @@ const C = {
   earlier:    '#a78bfa', // violet
   projects:   '#fb7185', // rose
   certs:      '#34d399', // emerald
-  profdev:    '#22d3ee', // cyan
   education:  '#e879f9', // fuchsia
 } as const
 
 /* ── Data ───────────────────────────────────────────────────────── */
+const PROFILE = [
+  'Software delivery and project management professional with 13+ years\u2019 experience across SaaS, automotive, healthcare and the public sector. Experienced in end-to-end software delivery across multiple concurrent projects, from requirements gathering and planning through to implementation and release. Work spans national public sector programmes, enterprise integrations, database migrations and the adoption of AI-driven solutions and automation.',
+  'Leads multidisciplinary, geographically distributed teams of up to 25 people, managing delivery governance, risk, dependencies and change across Agile and Waterfall environments. Has shaped product and programme strategy with the C-suite, with a growing focus on integrating AI into software development, testing and business workflows. Doubled release frequency at a SaaS company by improving how teams plan and deliver.',
+]
+
+const SKILLS = [
+  { label: 'Project and delivery management', value: 'requirements, scope, planning, scheduling, implementation, releases, SDLC' },
+  { label: 'Governance and control',          value: 'delivery governance, RAID, risk and dependency management, change control, UAT' },
+  { label: 'Leadership',                      value: 'multidisciplinary and distributed teams, stakeholder management, resource planning, recruitment' },
+  { label: 'Technical delivery',              value: 'systems integration, data migration, APIs, CI/CD, cloud platforms, test automation' },
+  { label: 'AI adoption',                     value: 'AI-assisted development, agentic workflows, AI implementation, Claude Code' },
+  { label: 'Delivery tools',                  value: 'Jira, Azure DevOps, GitLab, Miro, TestRail, Qase' },
+  { label: 'Development and AI tools',        value: 'Claude Code, TypeScript, React, Next.js, SQL, PostgreSQL, AWS, Azure' },
+  { label: 'Testing tools',                   value: 'Playwright, Playwright MCP, JMeter, Postman, Swagger, Mockoon, OWASP ZAP' },
+]
+
 const ROLES = [
   {
-    title:    'Head of QA',
-    note:     'Promoted from Lead QA',
-    company:  'Cloudbooking',
-    location: 'London, UK (Remote)',
-    period:   'Mar 2025 – Dec 2025',
-    summary:  'Directed QA strategy, delivery operations and performance across a 17-person SaaS team spanning web, mobile and tablet platforms on cloud-native applications hosted on AWS. Member of the senior management team, collaborating with the C-suite on product and programme strategy.',
+    title:    'QA Lead',
+    focus:    'Software Delivery and Quality Engineering',
+    company:  'CitNOW Group',
+    sector:   'Automotive software for dealers and manufacturers',
+    period:   'Jun 2026 – Present',
+    summary:  'Platform lead for Dealerweb, a showroom and lead management system with almost 16,000 users. Lead delivery and QA from start to finish across multiple concurrent projects.',
     achievements: [
-      'Doubled test coverage from 45% to 90% within six months through structured test case development, AI-assisted test generation, shift-left practices and embedding QA in backlog refinement',
-      'Reduced manual regression effort by 50% through targeted automation and tightened sprint scope',
-      "Overhauled the organisation's Agile delivery approach, improving release cadence from monthly to twice-monthly",
-      'Architected Playwright automation frameworks (JavaScript/TypeScript) for critical end-to-end workflows using AI-assisted development, establishing scalable automated regression capability',
-      'Managed test delivery across cloud-native SaaS applications hosted on Azure/AWS.',
-      'Implemented accessibility-first delivery (WCAG 2.1), embedding standards into sprint execution and supporting team adoption',
+      'Turn requirements and scope into project plans, sprints and release schedules',
+      'Lead a 10-person global test team and coordinate 20+ developers, product owners and specialists',
+      'Lead delivery of a wide range of integrations with global car manufacturers and third parties',
+      'Run weekly and fortnightly releases across projects, managing risks and cross-functional dependencies',
+      'Oversaw a PostgreSQL database migration involving hundreds of millions of records',
+      'Managed implementation of the Crescendo AI chatbot and a Salesforce-connected React360 integration',
+      'Introduced AI-assisted development and automation, improving test creation, coverage and efficiency',
+      'Delivered a full automated test suite for Dealerweb, alongside integration and performance testing',
     ],
-    closing: 'Operated across the full delivery lifecycle, bridging QA, product ownership and programme governance within a fast-moving SaaS environment. Managed all aspects of team leadership including resourcing, hiring and performance, while maintaining active Scrum Master and Product Owner responsibilities across the roadmap.',
-    tools:   'Axe DevTools · Azure DevOps · Claude Code · Google Lighthouse · Jira · Miro · NVDA · OWASP ZAP · Playwright (JavaScript, TypeScript) · Postman · Qase · SQL · Swagger · TestRail · WAV',
+  },
+  {
+    title:    'Head of QA',
+    focus:    'Delivery Operations and Quality',
+    company:  'Cloudbooking',
+    sector:   'Workplace management SaaS',
+    period:   'Mar 2025 – Dec 2025',
+    summary:  'Promoted from Lead QA to the senior management team, directing delivery operations, QA strategy and performance for a 17-person team across web, mobile and tablet products.',
+    achievements: [
+      'Doubled release frequency from monthly to twice monthly by overhauling Agile delivery',
+      'Cut manual regression effort by 50% through targeted automation and tighter sprint scope',
+      'Raised test coverage from 45% to 90% in six months by testing earlier and using AI to write tests',
+      'Shaped product and programme strategy with the C-suite while directing recruitment and resourcing',
+      'Drove the product roadmap from backlog to release as both Scrum Master and Product Owner',
+    ],
   },
   {
     title:    'Test Manager',
+    focus:    'Programme Delivery and QA',
     company:  'ITS Computing Ltd',
-    location: 'Belfast, UK (Remote)',
+    sector:   'Software for government and private clients',
     period:   'Jun 2021 – Dec 2024',
-    summary:  'Led QA and delivery across a 25-person distributed team spanning the UK and India, owning QA strategy, delivery governance and test lifecycle execution for major national public sector programmes within complex regulatory environments.',
+    summary:  'Led delivery and QA across 25 people in the UK and India on major national public sector programmes in complex regulatory environments.',
     achievements: [
-      'Delivered end-to-end QA strategy and full test lifecycle for national public sector programmes including LPS Rates and Benefits, Insolvency Service GB, NISRA, PBNI and FSNI',
-      'Built and scaled test automation capability from scratch, implementing Playwright and TestComplete while increasing regression coverage across all programmes',
-      'Standardised QA processes and governance frameworks across concurrent Agile and Waterfall programmes, establishing consistent quality standards across all active public sector accounts',
-      'Contributed QA strategy, technical input and risk mitigation to public sector bid and tender submissions',
-      'Implemented accessibility-first practices (WCAG 2.1), embedding accessibility standards and delivering team training',
+      'Owned delivery governance across all active programmes, covering change control, risk mitigation, UAT, performance testing and pre-release validation',
+      'Led work for public sector clients including Land & Property Services, the Insolvency Service, NISRA, the Probation Board for Northern Ireland and Forensic Science Northern Ireland',
+      'Ran Agile and Waterfall programmes side by side, with Scrum Master and Product Owner responsibilities',
+      'Standardised governance and processes, giving every public sector account the same standards',
+      'Contributed technical, delivery and risk input to public sector bids and tenders',
+      'Built test automation from scratch, increasing regression coverage across all programmes',
     ],
-    closing: 'Maintained Product Owner and Scrum Master responsibilities across concurrent Agile and Waterfall programmes, with additional scope covering performance testing, UAT, change control and pre-release validation across all active programmes.',
-    tools:   'Axe DevTools · Azure DevOps · JMeter · Jira · Miro · NVDA · Playwright (JavaScript) · Postman · SQL · Swagger · TestComplete · WAV',
   },
 ]
 
 const EARLIER = [
   {
     title:    'Senior QA Engineer',
-    company:  'HHA Exchange',
-    location: 'Belfast, UK',
+    focus:    null,
+    company:  'HHAeXchange',
+    sector:   'Homecare management software for US healthcare',
     period:   'Mar 2019 – Jun 2021',
     points: [
-      'BDD automation (SpecFlow/Gherkin), API and end-to-end testing on a large-scale US healthcare SaaS platform (.NET, Angular) within a regulated, distributed environment',
-      'Supported sprint planning, backlog refinement and UAT across Agile delivery cycles',
+      'Worked with developers and product owners to plan sprints, refine the backlog and run UAT',
+      'Led testing of new features on a large, regulated platform, from test planning to release sign-off',
     ],
   },
   {
     title:    'QA Engineer',
+    focus:    null,
     company:  'Flowlens',
-    location: 'Belfast, UK',
+    sector:   'Cloud production, stock and CRM software',
     period:   'Sept 2017 – Mar 2019',
     points: [
-      'Functional and integration testing across SaaS modules built on Ruby on Rails, including Xero and QuickBooks integrations',
-      'Produced test documentation and onboarding materials to improve knowledge transfer and support issue resolution',
+      'Tested Xero and QuickBooks integrations as well as the core product, writing onboarding guides for staff',
     ],
   },
   {
     title:    'UK QA Lead',
-    note:     'Promoted from Intern through to Senior QA',
+    focus:    'Delivery of enterprise CRM platforms',
     company:  'Concentrix',
-    location: 'Belfast, UK',
+    sector:   'Global customer experience and technology services',
     period:   'Nov 2013 – Nov 2016',
     points: [
-      'Managed a 10-person QA team across .NET CRM SaaS platforms for enterprise clients including Riverbed, Polycom, Symantec and Acronis',
-      'Owned end-to-end QA strategy, SDLC governance and defect management, with on-site stakeholder delivery in Boston, New York and San Francisco',
+      'Led on-site delivery in the United States with stakeholders in Boston, New York and San Francisco',
+      'Served major technology clients including Symantec, Riverbed, Polycom and Acronis',
+      'Earned successive promotions, from intern to managing a 10-person team within three years',
     ],
   },
-]
-
-const COMPETENCIES = [
-  'QA Strategy, Governance and Test Lifecycle Leadership',
-  'Test Automation and Quality Engineering (Playwright, BDD, CI/CD Integration)',
-  'AI-Assisted Development and Testing (Claude Code, Playwright MCP)',
-  'Multi-Team Leadership, Resourcing and Delivery Management',
-  'Agile Delivery and Product Leadership (Scrum Master, Product Owner)',
-  'Risk-Based Testing, Defect Management and Regulatory Compliance',
-  'Performance, API, Integration and Data Validation',
-  'Executive and Stakeholder Engagement and C-Suite Reporting',
 ]
 
 const PROJECTS = [
   {
-    name:        'stormontwatch.com',
-    subtitle:    'NI Assembly Transparency Platform',
-    period:      'Jan 2026 – present',
-    description: 'A civic transparency platform tracking every vote, bill and MLA expense in the Northern Ireland Assembly. Built in Next.js 14, TypeScript and PostgreSQL, deployed on Cloudflare Pages.',
+    name:   'Stormont Watch',
+    url:    'https://stormontwatch.com',
+    label:  'stormontwatch.com',
     points: [
-      'Automated daily sync pipeline integrating the NI Assembly public API across 10 data sources',
-      'Static-first ISR architecture serving 300+ pre-built pages from Cloudflare\'s global CDN with near-zero runtime database load',
-      'End-to-end CI/CD with automated lint, type check, build, deploy and daily sync with integrity guards',
+      'Independently built and launched a platform tracking Northern Ireland Assembly votes and expenses',
+      'Used AI-assisted development and automated a daily feed from the Assembly\u2019s public API',
+      'Covered in the Northern Irish press and used by MLAs, MPs, political parties and journalists',
     ],
-    closing: null,
   },
   {
-    name:        'nickshawqa.com',
-    subtitle:    'QA Knowledge Base & Portfolio',
-    period:      'Nov 2024 – present',
-    description: 'A QA-focused portfolio and knowledge base built with React and TypeScript via Claude Code, with Playwright MCP for visual verification and sanity testing throughout. Houses a 105+ article QA knowledge base across 13 structured topic areas. A portfolio of 15+ projects including:',
+    name:   'nickshawqa.com',
+    url:    'https://nickshawqa.com',
+    label:  'nickshawqa.com',
     points: [
-      'Live 3D global earthquake tracker powered by USGS real-time GeoJSON feed',
-      'Live ISS tracker with a custom GLSL atmospheric shader',
-      'Playwright test suite and a wider collection of React and TypeScript exercises',
+      'Built a QA portfolio and knowledge base in React and TypeScript using Claude Code, with Playwright MCP for visual and sanity checks',
+      'Wrote a 105+ article QA knowledge base across 13 topic areas',
+      'Built 15+ portfolio projects, including a live 3D earthquake tracker using USGS real-time data and a live ISS tracker',
     ],
-    closing: null,
   },
   {
-    name:        'asaware.org',
-    subtitle:    'Axial SpA Awareness Project',
-    period:      'Jan 2026 – present',
-    description: 'An informational site raising awareness of Ankylosing Spondylitis, developed in React, TypeScript and Vite. Encompasses independent front-end delivery including hosting, CI/CD and ongoing maintenance.',
-    points:  [],
-    closing: null,
+    name:   'ASAware',
+    url:    'https://asaware.org',
+    label:  'asaware.org',
+    points: [
+      'Built an information site raising awareness of axial spondyloarthritis (ankylosing spondylitis) in React, TypeScript and Vite',
+      'Delivered the front end independently, including hosting, CI/CD and ongoing maintenance',
+    ],
   },
 ]
 
 const CERTIFICATIONS = [
-  { name: 'Certified Scrum Master (CSM)',         year: '2025' },
-  { name: 'Certified Scrum Product Owner (CSPO)', year: '2025' },
-  { name: 'ISTQB Foundation Certificate',         year: '2013' },
-]
-
-const PROFESSIONAL_DEVELOPMENT = [
-  { name: 'Claude Code in Action',        issuer: 'Anthropic', year: '2026' },
-  { name: 'Introduction to Agent Skills', issuer: 'Anthropic', year: '2026' },
-  { name: 'Claude 101',                   issuer: 'Anthropic', year: '2026' },
+  { name: 'Claude Code in Action',                issuer: 'Anthropic', year: '2026' },
+  { name: 'Introduction to Agent Skills',         issuer: 'Anthropic', year: '2026' },
+  { name: 'Certified Scrum Master (CSM)',         issuer: null,        year: '2025' },
+  { name: 'Certified Scrum Product Owner (CSPO)', issuer: null,        year: '2025' },
+  { name: 'ISTQB Foundation Certificate',         issuer: null,        year: '2013' },
 ]
 
 /* ── Shared sub-components ──────────────────────────────────────── */
@@ -195,8 +209,8 @@ export default function CV() {
   return (
     <>
       <SEOHead
-        title="CV | Nick Shaw, Head of QA"
-        description="Online CV for Nick Shaw, Head of QA and Delivery with 12 years' experience leading software quality across SaaS, enterprise and public sector environments."
+        title="CV | Nick Shaw, Software Delivery Manager"
+        description="Online CV for Nick Shaw, Software Delivery Manager and Technical Project Manager with 13+ years' experience across SaaS, automotive, healthcare and the public sector."
         canonicalUrl="/cv"
         jsonLd={profilePageSchema()}
       />
@@ -229,10 +243,10 @@ export default function CV() {
             Nick Shaw
           </h1>
           <p className="text-accent font-mono text-[13px] tracking-widest uppercase mt-1">
-            Head of QA and Delivery
+            Software Delivery Manager · Technical Project Manager
           </p>
           <p className="text-text-muted font-mono text-[11px] mt-1">
-            SaaS · Enterprise · Public Sector
+            SaaS · Automotive · Healthcare · Public Sector
           </p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-4 text-text-muted font-mono text-[11px]">
             <span className="flex items-center gap-1.5"><MapPin size={11} /> Belfast, UK · Remote</span>
@@ -254,25 +268,29 @@ export default function CV() {
           transition={{ duration: 0.5, ease: 'easeOut', delay: 0.1 }}
           className="mb-8 md:mb-12"
         >
-          <SectionHeading icon={User} color={C.summary}>Professional Summary</SectionHeading>
-          <p className="text-text-secondary text-[15px] leading-[1.85]">
-            Head of QA and Delivery with 12 years' experience leading teams of up to 25 across SaaS, enterprise, public sector and healthcare environments. Proven in QA strategy, Playwright automation and regulated programme delivery, with a track record of measurable improvement in coverage, release cadence and production stability. Cross-functional leader with Scrum Master and Product Owner experience across Agile and Waterfall programmes, hands-on in AI-assisted testing using Claude Code and Playwright MCP.
-          </p>
+          <SectionHeading icon={User} color={C.summary}>Professional Profile</SectionHeading>
+          <div className="flex flex-col gap-4">
+            {PROFILE.map((para) => (
+              <p key={para.slice(0, 32)} className="text-text-secondary text-[15px] leading-[1.85]">{para}</p>
+            ))}
+          </div>
         </m.div>
 
-        {/* ── Core Competencies ─────────────────────────── */}
+        {/* ── Core Skills and Tools ─────────────────────── */}
         <m.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: 'easeOut', delay: 0.15 }}
           className="mb-8 md:mb-12"
         >
-          <SectionHeading icon={Zap} color={C.competencies}>Core Competencies</SectionHeading>
+          <SectionHeading icon={Zap} color={C.competencies}>Core Skills and Tools</SectionHeading>
           <div className="flex flex-col gap-2">
-            {COMPETENCIES.map((c) => (
-              <div key={c} className="flex items-start gap-2.5">
+            {SKILLS.map((s) => (
+              <div key={s.label} className="flex items-start gap-2.5">
                 <Bullet color={C.competencies} />
-                <span className="text-text-secondary text-[13px] leading-relaxed">{c}</span>
+                <span className="text-text-secondary text-[13px] leading-relaxed">
+                  <span className="font-semibold text-text-primary">{s.label}:</span> {s.value}
+                </span>
               </div>
             ))}
           </div>
@@ -294,8 +312,8 @@ export default function CV() {
                   <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-0.5 sm:gap-2 mb-1">
                     <div>
                       <span className="font-display font-semibold text-[15px] sm:text-[16px] text-text-primary">{role.title}</span>
-                      {role.note && (
-                        <span className="font-mono text-[10px] text-text-muted ml-2 tracking-wide">({role.note})</span>
+                      {role.focus && (
+                        <span className="font-mono text-[11px] text-text-muted ml-2 tracking-wide">{role.focus}</span>
                       )}
                     </div>
                     <span className="font-mono text-[11px] text-text-muted sm:flex-shrink-0">{role.period}</span>
@@ -303,10 +321,10 @@ export default function CV() {
                   <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 mb-3">
                     <span className="font-mono text-[12px]" style={{ color: C.experience }}>{role.company}</span>
                     <span className="text-bg-border hidden sm:inline">·</span>
-                    <span className="font-mono text-[11px] text-text-muted">{role.location}</span>
+                    <span className="font-mono text-[11px] text-text-muted">{role.sector}</span>
                   </div>
                   <p className="text-text-secondary text-[14px] leading-relaxed mb-3">{role.summary}</p>
-                  <ul className="space-y-2 mb-4">
+                  <ul className="space-y-2">
                     {role.achievements.map((a) => (
                       <li key={a} className="flex items-start gap-2.5">
                         <Bullet color={C.experience} />
@@ -314,13 +332,6 @@ export default function CV() {
                       </li>
                     ))}
                   </ul>
-                  {role.closing && (
-                    <p className="text-text-secondary text-[14px] leading-relaxed mb-3">{role.closing}</p>
-                  )}
-                  <p className="font-mono text-[11px] text-text-secondary leading-relaxed break-words">
-                    <span className="uppercase tracking-widest mr-2 text-[10px]" style={{ color: `${C.experience}99` }}>Tools</span>
-                    {role.tools}
-                  </p>
                 </div>
               </div>
             ))}
@@ -335,7 +346,7 @@ export default function CV() {
           transition={{ duration: 0.5, ease: 'easeOut' }}
           className="mb-8 md:mb-12"
         >
-          <SectionHeading icon={Clock} color={C.earlier}>Earlier Experience</SectionHeading>
+          <SectionHeading icon={Clock} color={C.earlier}>Earlier Career</SectionHeading>
           <div className="flex flex-col gap-7">
             {EARLIER.map((role) => (
               <div key={role.title + role.company} className="flex items-stretch gap-4 sm:gap-5">
@@ -344,8 +355,8 @@ export default function CV() {
                   <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-0.5 sm:gap-2 mb-1">
                     <div>
                       <span className="font-display font-semibold text-[15px] text-text-primary">{role.title}</span>
-                      {role.note && (
-                        <span className="font-mono text-[10px] text-text-muted ml-2 tracking-wide">({role.note})</span>
+                      {role.focus && (
+                        <span className="font-mono text-[11px] text-text-muted ml-2 tracking-wide">{role.focus}</span>
                       )}
                     </div>
                     <span className="font-mono text-[11px] text-text-muted sm:flex-shrink-0">{role.period}</span>
@@ -353,7 +364,7 @@ export default function CV() {
                   <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 mb-3">
                     <span className="font-mono text-[12px]" style={{ color: C.earlier }}>{role.company}</span>
                     <span className="text-bg-border hidden sm:inline">·</span>
-                    <span className="font-mono text-[11px] text-text-muted">{role.location}</span>
+                    <span className="font-mono text-[11px] text-text-muted">{role.sector}</span>
                   </div>
                   <ul className="space-y-2">
                     {role.points.map((p) => (
@@ -383,27 +394,26 @@ export default function CV() {
               <div key={project.name} className="flex items-stretch gap-4 sm:gap-5">
                 <AccentBar color={C.projects} />
                 <div className="flex-1 min-w-0">
-                  <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-0.5 sm:gap-2 mb-3">
-                    <div>
-                      <span className="font-display font-semibold text-[15px] text-text-primary">{project.name}</span>
-                      <span className="font-mono text-[11px] text-text-muted ml-2">{project.subtitle}</span>
-                    </div>
-                    <span className="font-mono text-[11px] text-text-muted sm:flex-shrink-0">{project.period}</span>
+                  <div className="mb-3">
+                    <span className="font-display font-semibold text-[15px] text-text-primary">{project.name}</span>
+                    <a
+                      href={project.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-mono text-[11px] ml-2 hover:underline"
+                      style={{ color: C.projects }}
+                    >
+                      {project.label}
+                    </a>
                   </div>
-                  <p className="text-text-secondary text-[13px] leading-relaxed mb-3">{project.description}</p>
-                  {project.points.length > 0 && (
-                    <ul className="space-y-2 mb-3">
-                      {project.points.map((p) => (
-                        <li key={p} className="flex items-start gap-2.5">
-                          <Bullet color={C.projects} />
-                          <span className="text-text-secondary text-[13px] leading-relaxed">{p}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                  {project.closing && (
-                    <p className="text-text-secondary text-[13px] leading-relaxed">{project.closing}</p>
-                  )}
+                  <ul className="space-y-2">
+                    {project.points.map((p) => (
+                      <li key={p} className="flex items-start gap-2.5">
+                        <Bullet color={C.projects} />
+                        <span className="text-text-secondary text-[13px] leading-relaxed">{p}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
               </div>
             ))}
@@ -419,39 +429,19 @@ export default function CV() {
           className="mb-8 md:mb-12"
         >
           <SectionHeading icon={Award} color={C.certs}>
-            <span className="sm:hidden">Qualifications</span>
-            <span className="hidden sm:inline">Qualifications and Certifications</span>
+            <span className="sm:hidden">Certifications</span>
+            <span className="hidden sm:inline">Certifications and Training</span>
           </SectionHeading>
           <div className="flex flex-col">
             {CERTIFICATIONS.map((q) => (
               <div key={q.name} className="flex items-stretch gap-3 py-2.5">
                 <AccentBar color={C.certs} />
                 <div className="flex-1 flex items-baseline justify-between gap-4 min-w-0">
-                  <span className="font-display font-medium text-[13px] text-text-primary">{q.name}</span>
-                  <span className="font-mono text-[11px] text-text-muted flex-shrink-0">{q.year}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </m.div>
-
-        {/* ── Professional Development ───────────────────── */}
-        <m.div
-          initial={{ opacity: 0, y: 16 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.1 }}
-          transition={{ duration: 0.5, ease: 'easeOut' }}
-          className="mb-8 md:mb-12"
-        >
-          <SectionHeading icon={BookOpen} color={C.profdev}>Professional Development</SectionHeading>
-          <div className="flex flex-col">
-            {PROFESSIONAL_DEVELOPMENT.map((q) => (
-              <div key={q.name} className="flex items-stretch gap-3 py-2.5">
-                <AccentBar color={C.profdev} />
-                <div className="flex-1 flex items-baseline justify-between gap-4 min-w-0">
                   <div className="min-w-0">
                     <span className="font-display font-medium text-[13px] text-text-primary">{q.name}</span>
-                    <span className="font-mono text-[10px] text-text-muted ml-2">{q.issuer}</span>
+                    {q.issuer && (
+                      <span className="font-mono text-[10px] text-text-muted ml-2">{q.issuer}</span>
+                    )}
                   </div>
                   <span className="font-mono text-[11px] text-text-muted flex-shrink-0">{q.year}</span>
                 </div>

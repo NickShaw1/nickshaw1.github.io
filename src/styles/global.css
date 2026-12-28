@@ -44,14 +44,9 @@ body {
   overflow-x: clip;
 }
 
-/* ─── Custom cursor (desktop only) ──────────────────────── */
-@media (pointer: fine) {
-  html, body {
-    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='4' fill='%230AFF9D' fill-opacity='0.8'/%3E%3Cline x1='12' y1='2' x2='12' y2='8' stroke='%230AFF9D' stroke-width='1.5'/%3E%3Cline x1='12' y1='16' x2='12' y2='22' stroke='%230AFF9D' stroke-width='1.5'/%3E%3Cline x1='2' y1='12' x2='8' y2='12' stroke='%230AFF9D' stroke-width='1.5'/%3E%3Cline x1='16' y1='12' x2='22' y2='12' stroke='%230AFF9D' stroke-width='1.5'/%3E%3C/svg%3E") 12 12, crosshair;
-  }
-  a, button, [role="button"], input, textarea, select, label {
-    cursor: pointer;
-  }
+/* ─── Cursor: browser default, hand on clickable controls ── */
+button, [role="button"], select, label {
+  cursor: pointer;
 }
 
 /* ─── Focus ring ─────────────────────────────────────────── */

@@ -49,7 +49,7 @@ const SECTIONS = [
 ] as const
 
 const ROLES = [
-  { title: 'QA Lead',             company: 'CitNOW Group',      period: '2026' },
+  { title: 'QA Lead',             company: 'CitNOW Group',      period: '2026', current: true },
   { title: 'Head of QA',         company: 'Cloudbooking',      period: '2025' },
   { title: 'Test Manager',       company: 'ITS Computing Ltd', period: '2021 – 2024' },
   { title: 'Senior QA Engineer', company: 'HHA Exchange',      period: '2019 – 2021' },
@@ -279,7 +279,7 @@ export default function About() {
                         <div className="flex-1 min-w-0">
                           <div className="flex items-baseline justify-between gap-2">
                             <span className="font-display font-semibold text-[13px] sm:text-[14px] text-text-primary leading-snug">{role.title}</span>
-                            <span className="font-mono text-[11px] text-text-muted flex-shrink-0">{role.period}</span>
+                            <span className="font-mono text-[11px] text-text-muted flex-shrink-0">{role.period}{'current' in role && role.current && <> – <em className="text-accent">Present</em></>}</span>
                           </div>
                           <span className="font-mono text-[11px] text-text-muted mt-0.5 block">{role.company}</span>
                         </div>
@@ -411,7 +411,7 @@ export default function About() {
                 icon={<Dog size={16} />}
                 iconColour="text-[#fbbf24]"
                 imgClass="object-cover object-[center_45%]"
-                rows={[['Breed', 'Cavapoo'], ['Age', getPippinAge()], ['Fav. food', 'Yoghurt'], ['Hobbies', 'Walks, Toys']]}
+                rows={[['Breed', 'Cavapoo'], ['Age', getPippinAge()], ['Fav. food', 'Eggs'], ['Hobbies', 'Walks, Toys']]}
               />
             }
           >

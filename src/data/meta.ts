@@ -72,9 +72,9 @@ The gardening is a year-round project with mixed results. Some things thrive, so
 
 A short story I wrote, [Kootenai Falls](https://humag.co/prose/kootenai-falls), was published by The Honest Ulsterman. In 2026, I was also selected as a scriptwriter for the BBC's [Voices development scheme](https://www.bbc.co.uk/writers/blog/voices-2026-belfast) in Belfast.`,
 
-    adventures: `We have travelled widely in recent years, from Japan, France and Portugal to four road trips across the USA, taking in Yosemite, the California coast, New York and Cape Cod.
+    adventures: `We have travelled widely in recent years, from Japan, Italy, France and Portugal to five road trips across the USA, taking in Yosemite, the California coast, New York and Cape Cod.
 
-Our most recent trip took us to the Amalfi Coast and the ancient city of Matera in southern Italy, one of the oldest continuously inhabited settlements on Earth and a genuinely remarkable place to visit.
+Our most recent trip took us to Zion National Park in Utah and on to Los Angeles.
 
 There is always somewhere next on the list. Planning is half the fun.`,
   },
