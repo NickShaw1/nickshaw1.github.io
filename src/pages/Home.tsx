@@ -95,7 +95,7 @@ export default function Home() {
                   "
                 />
                 <p className="text-text-secondary text-[15px] leading-relaxed">
-                  Hi, I'm Nick. I've spent 12 years delivering quality software across commercial and public sector teams. I'm based in Belfast, Northern Ireland.
+                  Hi, I'm Nick. I've spent 13 years delivering quality software across commercial and public sector teams. I'm based in Belfast, Northern Ireland.
                 </p>
               </m.div>
 

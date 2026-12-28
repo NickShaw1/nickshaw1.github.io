@@ -4,7 +4,7 @@ export const meta = {
   location:        'County Down, Northern Ireland',
   canonicalBase:   'https://www.nickshawqa.com',
   domain:          'nickshawqa.com',
-  year:            '2026',
+  year:            '2027',
 
   social: {
     linkedin: 'https://www.linkedin.com/in/nickshawqa/',
@@ -38,7 +38,7 @@ export const meta = {
   ],
 
   stats: {
-    yearsExperience: '12',
+    yearsExperience: '13',
     teamSize:        '25+',
     bugsRaised:      '10,000+',
   },
