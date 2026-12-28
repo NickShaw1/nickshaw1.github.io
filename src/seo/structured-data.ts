@@ -20,7 +20,7 @@ export function personSchema(): Record<string, unknown> {
       addressCountry: 'GB',
     },
     description:
-      `Head of QA with 12 years of experience in software testing and delivery, based in County Down, Northern Ireland.`,
+      `QA Lead with 13 years of experience in software testing and delivery, based in County Down, Northern Ireland.`,
   }
 }
 

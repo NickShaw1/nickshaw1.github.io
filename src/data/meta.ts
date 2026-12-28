@@ -1,6 +1,6 @@
 export const meta = {
   name:            'Nick Shaw',
-  jobTitle:        'Head of QA',
+  jobTitle:        'QA Lead',
   location:        'County Down, Northern Ireland',
   canonicalBase:   'https://www.nickshawqa.com',
   domain:          'nickshawqa.com',
@@ -15,11 +15,11 @@ export const meta = {
   seo: {
     home: {
       title:       'Nick Shaw | Senior QA and Delivery, Belfast',
-      description: 'Nick Shaw is a Head of QA based in County Down, Northern Ireland, with 12 years of experience in software testing and delivery.',
+      description: 'Nick Shaw is a QA Lead based in County Down, Northern Ireland, with 13 years of experience in software testing and delivery.',
     },
     about: {
       title:       'About Nick Shaw | Senior QA and Delivery, Belfast',
-      description: 'Nick Shaw is a Head of QA and software delivery professional based in County Down, Northern Ireland, with 12 years of experience.',
+      description: 'Nick Shaw is a QA Lead and software delivery professional based in County Down, Northern Ireland, with 13 years of experience.',
     },
     blog: {
       title:       'Blog | Nick Shaw',

@@ -249,7 +249,7 @@ export default function About() {
                 icon={<User size={16} />}
                 iconColour="text-accent"
                 imgClass="object-cover object-[center_10%]"
-                rows={[['Field', 'QA & Delivery'], ['Based', 'County Down'], ['Experience', '12 years']]}
+                rows={[['Field', 'QA & Delivery'], ['Based', 'County Down'], ['Experience', '13 years']]}
               />
             }
           >
